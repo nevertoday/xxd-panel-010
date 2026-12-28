@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 010｜Black-and-White Storybook: compresses a photo into a rough black dry-media picture-book silhouette on near-pure white paper — rounded, chunky, slightly naive shapes built from short, forceful strokes of black crayon or charcoal with paper grain, broken strokes, ragged edges and specks of white showing through, the head or most memorable part gently enlarged, white feature areas cut into the black for the face, eyes, a window or an opening, a few dots and dashes for expression, one rough ground line and very few marks for setting, no colour and no grey gradients, plus one short title with a number or a tiny quiet line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. The design is black and white only. Use when the user invokes xxd-panel-010 or asks for black crayon silhouettes, black-and-white picture-book art or charcoal storybook illustration from a photo.",
-  "short_description": "黑白旧童书：把照片压成近白纸面上粗黑蜡笔涂出的童书剪影",
+  "short_description": "粗黑剪影抠白·蜡笔干擦·童书篇章头：把照片压成近白纸面上粗黑蜡笔涂出的童书剪影",
   "zh-CN": {
-    "name": "黑白旧童书",
+    "name": "粗黑剪影抠白·蜡笔干擦·童书篇章头",
+    "old_name": "黑白旧童书",
+    "open": "用粗黑蜡笔在白纸上涂出黑影，边缘毛糙，黑块里还透着纸纹。脸部和窗洞，就直接从黑影里抠成白块。",
+    "points": [
+      {
+        "title": "把白纸当灯光用",
+        "text": "深夜餐馆那张，那排玻璃窗和大门直接从黑墙里抠成了白纸，车灯也就留了两个白点。画里一点颜色都没涂，可黑块这么一围着白纸，整间店倒像还亮着灯。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "背景一空，动作就显了",
+        "text": "骑马雕像那张，毛糙的黑蜡笔边蹭在白纸上，原图两边的高树和石座全省去了，人马就踩着一条黑线。周围这么一空，举高的剑和抬起的马蹄反倒显了出来。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "黑影里别到处留白，只抠最好认的那几处：小狗抠出脸，茶壶抠出壶口。周围全是黑的，视线自然落到白处，五官不用画全也认得出来。",
+    "trick_prompt": "纯白纸底粗黑蜡笔剪影插画，不用彩色和灰阶；笔触毛糙露纸纹，黑块中切出白色特征区并点极少黑线，配一条粗糙地面线和短标题。",
+    "when": "找动作有戏的照片来用：竖大拇指的半身照、亮着窗的夜色小店，或者趴着的狗。",
     "tagline": "把照片压成近白纸面上用粗黑蜡笔涂出来的童书剪影，只有黑和白。",
     "look": "主体被概括成圆润、敦厚、略带稚拙的黑色形体，头部或最有记忆点的局部会被适度放大；黑色由短促有力的蜡笔或炭笔反复涂出，留着纸纹、断笔、毛边和局部露白，轮廓有点摇晃。最关键的地方用黑色里突然切出的白色区域来认，比如脸、眼睛周围、窗洞或器皿开口，再用几个黑点和短线完成表情。四周是大片干净留白，只用一条粗糙地面线或几笔记号提示环境，没有彩色，也没有灰色渐变。文字是一个短标题加编号或一句极短的小文案，可以是印刷小字，也可以是笨拙的蜡笔字。",
     "traits": [

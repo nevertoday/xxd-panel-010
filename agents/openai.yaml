@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-010"
-  short_description: "黑白旧童书：把照片压成近白纸面上粗黑蜡笔涂出的童书剪影"
+  short_description: "粗黑剪影抠白·蜡笔干擦·童书篇章头：把照片压成近白纸面上粗黑蜡笔涂出的童书剪影"
   default_prompt: "Use $xxd-panel-010 to turn my photo into Black-and-White Storybook artwork."
 
 policy:

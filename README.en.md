@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 010｜Black-and-White Storybook
+# XXD Panel 010｜White-Cut Silhouette · Dry Crayon · Storybook Opener
 
 **Compresses a photo into a rough black-crayon picture-book silhouette on near-white paper, in black and white only.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Thick black crayon fills in silhouettes on white paper, with rough edges and paper grain showing right through the dark. Faces and window openings get cut straight out of the black as plain white shapes.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090083230317945129"><img src="./assets/examples/sample-02.jpg" alt="White paper as light"></a><br><strong>White paper as light</strong><br>In the late-night diner piece, the row of glass windows and the front door are cut straight out of the black wall down to bare white paper, and the car lights are just two white dots. Not a drop of colour goes on the page. Still, with that black pressing in around the white, the whole diner looks like its lights are still on.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090083230317945129"><img src="./assets/examples/sample-04.jpg" alt="Empty space sharpens the action"></a><br><strong>Empty space sharpens the action</strong><br>In the equestrian statue piece, the black crayon leaves rough, dry edges on the white paper. The tall trees on both sides and the stone pedestal from the photo are completely gone, leaving the rider and horse on a single black line. With all that open space around them, the raised sword and lifted hoof stand right out.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Don't punch white gaps all over the silhouette. Only punch out the most recognisable spots in white, like a dog's face or a teapot's spout. With black all around them, your eye is drawn straight to the white, so it reads clearly even without drawing every feature.
+
+Copy this line:
+
+> Bold black crayon silhouette illustration on a pure white paper ground, no colour and no greyscale; rough strokes showing paper grain, a white feature area left bare inside the black mass with minimal black lines inside, plus one rough ground line and a short title.
+
+**When to use it:** Reach for photos with a bit of drama in the pose: a half-body shot of someone giving a thumbs-up, a little shop at night with lit windows, or a dog lying down.
+
+**Formerly:** Black-and-White Storybook<br>**Keywords:** Bold black silhouette · White feature cut-outs · Dry media · Picture book · Minimal setting
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 010 prompt.
 
-- **What it looks like:** The subject is reduced to rounded, chunky, slightly naive black shapes, with the head or most memorable part gently enlarged; the black is built from short, forceful strokes of crayon or charcoal, leaving paper grain, broken strokes, ragged edges and specks of white, with a slightly wobbly outline. The key features are read through white areas cut sharply into the black, such as a face, the area around the eyes, a window or the mouth of a jar, finished with a few black dots and dashes. Around it is wide clean white space, with only a rough ground line or a few marks for setting, no colour and no grey gradients. Text is one short title with a number or a tiny quiet line, in small print or clumsy crayon lettering.
-- **Keywords:** Bold black silhouette · White feature cut-outs · Dry media · Picture book · Minimal setting
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 010｜Black-and-White Storybook: compresses a photo into a rough black dry-media picture-book silhouette on near-pure white paper — rounded, chunky, slightly naive shapes built from short, forceful strokes of black crayon or charcoal with paper grain, broken strokes, ragged edges and specks of white showing through, the head or most memorable part gently enlarged, white feature areas cut into the black for the face, eyes, a window or an opening, a few dots and dashes for expression, one rough ground line and very few marks for setting, no colour and no grey gradients, plus one short title with a number or a tiny quiet line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. The design is black and white only. Use when the user invokes xxd-panel-010 or asks for black crayon silhouettes, black-and-white picture-book art or charcoal storybook illustration from a photo.",
+  "skill_description": "XXD Panel 010｜White-Cut Silhouette: compresses a photo into a rough black dry-media picture-book silhouette on near-pure white paper — rounded, chunky, slightly naive shapes built from short, forceful strokes of black crayon or charcoal with paper grain, broken strokes, ragged edges and specks of white showing through, the head or most memorable part gently enlarged, white feature areas cut into the black for the face, eyes, a window or an opening, a few dots and dashes for expression, one rough ground line and very few marks for setting, no colour and no grey gradients, plus one short title with a number or a tiny quiet line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. The design is black and white only. Use when the user invokes xxd-panel-010 or asks for black crayon silhouettes, black-and-white picture-book art or charcoal storybook illustration from a photo.",
   "short_description": "粗黑剪影抠白·蜡笔干擦·童书篇章头：把照片压成近白纸面上粗黑蜡笔涂出的童书剪影",
   "zh-CN": {
     "name": "粗黑剪影抠白·蜡笔干擦·童书篇章头",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Black-and-White Storybook",
+    "name": "White-Cut Silhouette · Dry Crayon · Storybook Opener",
+    "old_name": "Black-and-White Storybook",
+    "open": "Thick black crayon fills in silhouettes on white paper, with rough edges and paper grain showing right through the dark. Faces and window openings get cut straight out of the black as plain white shapes.",
+    "points": [
+      {
+        "title": "White paper as light",
+        "text": "In the late-night diner piece, the row of glass windows and the front door are cut straight out of the black wall down to bare white paper, and the car lights are just two white dots. Not a drop of colour goes on the page. Still, with that black pressing in around the white, the whole diner looks like its lights are still on.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "Empty space sharpens the action",
+        "text": "In the equestrian statue piece, the black crayon leaves rough, dry edges on the white paper. The tall trees on both sides and the stone pedestal from the photo are completely gone, leaving the rider and horse on a single black line. With all that open space around them, the raised sword and lifted hoof stand right out.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "Don't punch white gaps all over the silhouette. Only punch out the most recognisable spots in white, like a dog's face or a teapot's spout. With black all around them, your eye is drawn straight to the white, so it reads clearly even without drawing every feature.",
+    "trick_prompt": "Bold black crayon silhouette illustration on a pure white paper ground, no colour and no greyscale; rough strokes showing paper grain, a white feature area left bare inside the black mass with minimal black lines inside, plus one rough ground line and a short title.",
+    "when": "Reach for photos with a bit of drama in the pose: a half-body shot of someone giving a thumbs-up, a little shop at night with lit windows, or a dog lying down.",
     "tagline": "Compresses a photo into a rough black-crayon picture-book silhouette on near-white paper, in black and white only.",
     "look": "The subject is reduced to rounded, chunky, slightly naive black shapes, with the head or most memorable part gently enlarged; the black is built from short, forceful strokes of crayon or charcoal, leaving paper grain, broken strokes, ragged edges and specks of white, with a slightly wobbly outline. The key features are read through white areas cut sharply into the black, such as a face, the area around the eyes, a window or the mouth of a jar, finished with a few black dots and dashes. Around it is wide clean white space, with only a rough ground line or a few marks for setting, no colour and no grey gradients. Text is one short title with a number or a tiny quiet line, in small print or clumsy crayon lettering.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "モノクロ古書絵本",
-    "tagline": "写真を、白に近い紙の上に太い黒クレヨンで塗った絵本のシルエットにします。色は黒と白だけです。",
+    "name": "白抜き黒シルエット・クレヨンのかすれ塗り・絵本の章扉",
+    "old_name": "モノクロ古書絵本",
+    "open": "太い黒クレヨンで白い紙にシルエットを塗り、ざらっとした縁と、黒の中に透ける紙の目を残します。顔や窓は、その黒の塊からそのまま白く抜いています。",
+    "points": [
+      {
+        "title": "白紙をそのまま灯りに",
+        "text": "深夜のダイナーの1枚では、並ぶガラス窓と入口のドアを黒い壁からそのまま白く抜き、車のライトも白い点を2つだけ残しています。色はまったく使っていません。それでも黒い塊で紙の白を囲むだけで、お店全体にまだ灯りがともっているように見えます。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "背景を空けると動きが際立つ",
+        "text": "騎馬像の1枚は、ざらついた黒クレヨンの縁が白い紙の上でかすれています。元の写真の両側にあった高い木と石の台座はすべて省き、人と馬は1本の黒い線の上に乗っているだけです。周りをこれだけ空けると、高く掲げた剣と、持ち上げた馬の蹄がかえって際立って見えます。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "黒いシルエットの中はあちこち白く残さず、いちばん見分けやすいところだけ抜きます。犬なら顔、ティーポットなら注ぎ口だけです。周りが真っ黒なので視線が自然と白に集まり、目鼻立ちや細部まで描ききらなくても一目でわかります。",
+    "trick_prompt": "純白の紙地に描いた太い黒クレヨンのシルエットイラスト。カラーとグレースケールは使わず、かすれたタッチで紙の目を残す。黒い塊から特徴となる部分を白く抜き、ごくわずかな黒線を加え、粗い地面の線を1本と短いタイトルを添える。",
+    "when": "ポーズや動きに表情のある写真にぴったりです。親指を立てた上半身の写真、窓に灯りがともる夜のお店、伏せている犬などを選んでみてください。",
+    "tagline": "写真を、白に近い紙に太い黒クレヨンで塗った絵本風のシルエットに、黒と白だけでまとめます。",
     "look": "主役は丸くてずんぐりした、少し素朴な黒い形にまとめ、頭やいちばん印象に残る部分をほどよく大きくします。黒は短く力強いクレヨンや木炭のストロークを重ねて塗り、紙の目、途切れた筆跡、毛羽立った縁、ところどころの白抜けを残し、輪郭は少し揺れます。いちばん大事な部分は、黒の中にすっと切り抜いた白い部分で見分けます。顔、目のまわり、窓、器の口などで、そこに黒い点や短い線を少し足して表情をつけます。まわりは広くきれいな余白で、ざらついた地面の線一本や数個の印で環境を示すだけ、色もグレーのグラデーションもありません。文字は短いタイトルに番号かごく短い一言を添え、小さな活字でも、ぎこちないクレヨン文字でもかまいません。",
     "traits": [
-      "太い黒のシルエット",
-      "白抜きの特徴",
-      "乾いた画材",
+      "太く塗った黒シルエット",
+      "特徴部分の白抜き",
+      "乾性画材",
       "絵本",
-      "最小限の環境"
+      "最小限の背景"
     ],
     "good": [
       "輪郭に個性のある動物や人：フクロウ、ウサギ、帽子をかぶった子ども",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "흑백 옛 그림책",
-    "tagline": "사진을 흰 종이 위에 굵은 검은 크레용으로 칠한 그림책 실루엣으로 바꿉니다. 색은 검정과 흰색뿐입니다.",
+    "name": "하얗게 파낸 실루엣 · 크레용 드라이 터치 · 동화책 챕터 컷",
+    "old_name": "흑백 옛 그림책",
+    "open": "굵은 검은 크레용으로 흰 종이에 실루엣을 거칠게 문질러 채웠어요. 가장자리는 울퉁불퉁하고 검은 면 사이로 종이 결이 비치는데, 얼굴이나 창문은 그 안에서 흰 면으로 그대로 파냈어요.",
+    "points": [
+      {
+        "title": "흰 종이로 켠 불빛",
+        "text": "심야 식당 그림이에요. 쭉 이어진 유리창과 출입문은 검은 벽에서 흰 종이가 그대로 드러나게 파내고, 차 불빛도 흰 점 두 개만 남겼어요. 색은 하나도 안 썼는데 검은 면이 흰 종이를 둘러싸니까 가게 전체에 아직 불이 켜진 것처럼 보여요.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "배경을 비우니 동작이 살아요",
+        "text": "말 탄 동상 그림이에요. 거친 검은 크레용 가장자리가 흰 종이에 긁히듯 묻어 있고, 원본 사진 양옆의 큰 나무와 돌 받침은 싹 뺐어요. 사람과 말은 검은 선 하나만 밟고 서 있어요. 주변을 이렇게 비워 두니 높이 든 검과 들어 올린 말발굽이 오히려 확 눈에 띄어요.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "검은 실루엣에 흰색을 여기저기 남기지 마세요. 강아지는 얼굴, 주전자는 주둥이처럼 가장 알아보기 쉬운 몇 군데만 파내면 돼요. 주변이 온통 검으니 시선이 자연스럽게 흰 부분으로 모여서, 눈코입을 다 그리지 않아도 뭔지 바로 알 수 있어요.",
+    "trick_prompt": "순백색 종이 바탕의 굵은 검은색 크레용 실루엣 일러스트, 색채와 회색조는 사용하지 않음. 획을 거칠게 남겨 종이 결이 비치게 하고, 검은 덩어리 속에서 특징이 되는 영역을 흰색으로 파내 최소한의 검은 선만 더함. 거친 바닥선 한 줄과 짧은 제목을 함께 배치.",
+    "when": "동작에 이야기가 담긴 사진을 골라 보세요. 엄지를 치켜든 반신 사진, 창문에 불이 켜진 밤의 작은 가게, 엎드린 강아지가 잘 어울려요.",
+    "tagline": "사진을 흰색에 가까운 종이 위에 굵은 검은 크레용으로 칠한, 검정과 흰색뿐인 동화책 실루엣으로 간결하게 옮깁니다.",
     "look": "주인공은 둥글고 묵직하며 조금 서툰 검은 형태로 줄이고, 머리나 가장 기억에 남는 부분은 적당히 키웁니다. 검정은 짧고 힘 있는 크레용이나 목탄 획을 거듭 칠해 만들며, 종이 결, 끊긴 획, 거친 가장자리, 군데군데 비치는 흰 점을 남기고 윤곽은 조금 흔들립니다. 가장 중요한 부분은 검정 속에 갑자기 오려 낸 흰 영역으로 알아봅니다. 얼굴, 눈 주위, 창문, 그릇 입구 같은 곳이며, 검은 점과 짧은 선 몇 개로 표정을 마무리합니다. 주변은 넓고 깨끗한 여백이고, 거친 땅 선 하나나 기호 몇 개로만 환경을 알리며, 색도 회색 그라데이션도 없습니다. 글자는 짧은 제목 하나에 번호나 아주 짧은 문장을 곁들이며, 작은 인쇄체나 서툰 크레용 글씨도 좋습니다.",
     "traits": [
-      "굵은 검은 실루엣",
-      "흰색 특징 영역",
+      "굵직한 검은 실루엣",
+      "하얗게 파낸 특징 부분",
       "건식 재료",
-      "그림책",
-      "최소한의 환경"
+      "동화책",
+      "최소한의 배경"
     ],
     "good": [
       "윤곽에 개성이 있는 동물이나 사람: 부엉이, 토끼, 모자 쓴 아이",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "كتاب الأطفال القديم بالأبيض والأسود",
-    "tagline": "يختصر الصورة في ظلّ أسود خشن مرسوم بقلم شمع على ورق شبه أبيض، كصفحة من كتاب أطفال، بالأسود والأبيض فقط.",
+    "name": "صورة ظلية مفرّغة بالأبيض · فرك شمعي جاف · فاتحة فصل لكتاب أطفال",
+    "old_name": "كتاب الأطفال القديم بالأبيض والأسود",
+    "open": "بقلم شمعي أسود سميك، تُرسم الصورة الظلية بحواف خشنة على ورق أبيض، بينما تبقى حبيبات الورق ظاهرة وسط السواد. أما الوجوه وفتحات النوافذ، فتُقتطع مباشرة من الصورة الظلية لتصير مساحات بيضاء.",
+    "points": [
+      {
+        "title": "الورق الأبيض يصير ضوءاً",
+        "text": "في صورة المطعم آخر الليل، اقتُطع صف النوافذ الزجاجية والباب الرئيسي مباشرة من الجدار الأسود فظهرا بلون الورق الأبيض. أما مصابيح السيارة، فاكتفى الرسم بتمثيلها بنقطتين بيضاوين فقط. لا ألوان في الرسم، لكن الكتل السوداء حين تحيط بالورق الأبيض تجعل المطعم كله يبدو كأن أنواره ما زالت مضاءة.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "حين تخلو الخلفية تبرز الحركة",
+        "text": "في صورة تمثال الفارس، تظهر الحواف الخشنة للشكل المرسوم بالقلم الشمعي الأسود على الورق الأبيض. حُذِفت من الرسم الأشجار العالية على الجانبين والقاعدة الحجرية التي تظهر في الصورة الأصلية، فلم يبقَ تحت الراكب والحصان سوى خط أسود واحد. ومع هذا الفراغ حولهما، يبرز السيف المرفوع وحافر الحصان المرتفع.",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "لا تترك مساحات بيضاء في كل مكان داخل الصورة الظلية السوداء. اقتطع فقط الأجزاء التي يسهل التعرّف عليها: وجه الكلب الصغير، وفوهة إبريق الشاي. وحين يكون كل ما حولها أسود، تتجه العين تلقائياً إلى البياض، فيسهل تمييز الشكل حتى من دون رسم الملامح كلها.",
+    "trick_prompt": "رسم توضيحي بأسلوب الصورة الظلية بقلم شمعي أسود سميك على أرضية ورقية بيضاء نقية، من دون ألوان أو تدرجات رمادية؛ ضربات شمعية خشنة تكشف حبيبات الورق، مع مساحات بيضاء مقتطعة داخل الكتل السوداء تُبرز المعالم المميِّزة، وعدد ضئيل جداً من الخطوط السوداء، وخط خشن واحد يمثّل الأرض، وعنوان قصير.",
+    "when": "اختر صوراً فيها حركة لافتة: صورة نصفية لشخص يرفع إبهامه، أو صورة متجر صغير ليلاً بنوافذ مضاءة، أو صورة كلب مستلقٍ.",
+    "tagline": "يختصر اللقطة الفوتوغرافية في صورة ظلية بأسلوب كتب الأطفال، مرسومة بقلم شمعي أسود سميك على ورق شبه أبيض، بالأسود والأبيض فقط.",
     "look": "يُختزل العنصر في أشكال سوداء مستديرة ممتلئة فيها شيء من العفوية، مع تكبير خفيف للرأس أو لأكثر الأجزاء رسوخاً في الذاكرة. يُبنى السواد بضربات قصيرة قوية من قلم الشمع أو الفحم، فتبقى حبيبات الورق والضربات المنقطعة والحواف الخشنة وبقع بيضاء متفرقة، والحدود مهتزة قليلاً. تُقرأ أهم الملامح من مناطق بيضاء مقطوعة فجأة داخل السواد، كالوجه أو ما حول العينين أو نافذة أو فوهة إناء، ثم تكتمل بنقاط سوداء وشرطات قليلة. حوله فراغ أبيض نظيف واسع، ولا يُلمَّح إلى المكان إلا بخط أرض خشن أو علامات قليلة، بلا ألوان ولا تدرجات رمادية. النص عنوان قصير مع رقم أو جملة صغيرة هادئة، بحروف طباعية صغيرة أو بكتابة شمعية خرقاء.",
     "traits": [
-      "ظل أسود عريض",
-      "مناطق ملامح بيضاء",
+      "صورة ظلية بسواد كثيف",
+      "مساحات بيضاء للمعالم المميِّزة",
       "وسائط جافة",
-      "كتب الأطفال",
-      "أقل قدر من المكان"
+      "كتاب أطفال",
+      "خلفية شبه خالية"
     ],
     "good": [
       "حيوانات أو أشخاص بحدود مميزة: بومة، أرنب، طفل يعتمر قبعة",
